@@ -1,16 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Mekong Pack Solutions introduces packaging options for customers and businesses in Cambodia. Explore our product categories
-     and contact us to discuss your packaging needs. ">
-    <meta name="keywords" content="Mekong Pack Solution">
-    <title>project mekong</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mekong Pack Solutions | Phnom Penh, Cambodia</title>
+    <meta name="description"
+        content="Practical packaging for shops and growing businesses in Cambodia. Paper bags, boxes, food containers and protective packaging.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>hi</h1>
-    ,<img src="/images/image.png" alt="">
 
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home"><img class="brand-logo" src="images/logo.png"
+                    alt="Mekong Pack Solutions, home" width="720" height="179"></a>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="site-nav"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HOME -->
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <p class="label">Phnom Penh, Cambodia / Since 2018</p>
+                    <h1>Practical packaging. Ready for your business.</h1>
+                    <p>From paper bags to shipping boxes, explore packaging options for your shop, growing business or
+                        next partnership.</p>
+                    <div class="actions">
+                        <a class="btn" href="#products">Explore products</a>
+                        <a class="btn btn-outline" href="#contact">Discuss your needs</a>
+                    </div>
+                </div>
+                <img class="hero-art" src="images/hero.png" alt="Eco-friendly packaging products" width="500"
+                    height="500">
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="section white" id="products">
+            <div class="container">
+                <div class="catalogue-head">
+                    <div>
+                        <p class="eyebrow">Our catalogue</p>
+                        <h2>Explore our <em>products</em></h2>
+                    </div>
+                </div>
+                <div class="toolbar">
+                    <div class="pills" role="group" aria-label="Filter by category">
+                        <button type="button" class="pill" data-filter="all" aria-pressed="true">All products</button>
+                        <button type="button" class="pill" data-filter="bags" aria-pressed="false">Paper bags</button>
+                        <button type="button" class="pill" data-filter="boxes" aria-pressed="false">Cardboard
+                            boxes</button>
+                        <button type="button" class="pill" data-filter="food" aria-pressed="false">Food
+                            containers</button>
+                        <button type="button" class="pill" data-filter="protection" aria-pressed="false">Protective
+                            packaging</button>
+                    </div>
+                    <form class="search" id="product-search" role="search">
+                        <label class="sr-only" for="search-input">Search products</label>
+                        <div class="search-field">
+                            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                                <circle cx="11" cy="11" r="7" />
+                                <path d="m20 20-4-4" />
+                            </svg>
+                            <input type="search" id="search-input" placeholder="Search products..." autocomplete="off">
+                        </div>
+                        <button class="btn" type="submit">Search</button>
+                    </form>
+                </div>
+                <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <img src="/images/main.png" alt="Paper shopping bags">
+                        <span>Bags</span>
+                        <h3>Paper bags</h3>
+                        <p>For retail purchases and everyday carry.</p>
+                        <a class="btn" href="#contact" data-type="product">Ask about this</a>
+                    </article>
+                    <article class="product-card">
+                        <img src="images/cardboard.jpg" alt="Cardboard packaging boxes">
+                        <span>Boxes</span>
+                        <h3>Cardboard boxes</h3>
+                        <p>For packing, storage and dispatch.</p>
+                        <a class="btn" href="#contact" data-type="product">Ask about this</a>
+                    </article>
+                    <article class="product-card">
+                        <img src="images/food%20container.jpg" alt="Food packaging containers">
+                        <span>Food</span>
+                        <h3>Food containers</h3>
+                        <p>Discuss size and intended food use.</p>
+                        <a class="btn" href="#contact" data-type="product">Ask about this</a>
+                    </article>
+                    <article class="product-card">
+                        <img src="images/pro2.jpg" alt="Protective packaging material">
+                        <span>Protection</span>
+                        <h3>Protective packaging</h3>
+                        <p>For wrapping and separating items.</p>
+                        <a class="btn" href="#contact" data-type="product">Ask about this</a>
+                    </article>
+                </div>
+                <div class="info-box">
+                    <h3>Before choosing, confirm the details</h3>
+                    <dl>
+                        <dt>Paper bags</dt>
+                        <dd>Bag dimensions, handle style and intended load.</dd>
+                        <dt>Cardboard boxes</dt>
+                        <dd>Internal dimensions, item weight and packing method.</dd>
+                        <dt>Food containers</dt>
+                        <dd>Portion size, lid fit, temperature and suitability for food contact.</dd>
+                        <dt>Protective packaging</dt>
+                        <dd>Item fragility, wrapping method and amount required.</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section tint" id="about">
+            <div class="container">
+                <p class="label">About Mekong Pack Solutions</p>
+                <h2>Practical supply. Human connection.</h2>
+                <p class="lead">Mekong Pack Solutions is a simulated Cambodian packaging supplier based in Phnom Penh,
+                    operating since 2018. This student website introduces paper bags, cardboard boxes, food containers
+                    and protective packaging to retail customers, businesses and potential partners.</p>
+                <div class="card-grid three">
+                    <div class="card">
+                        <h3>Be practical</h3>
+                        <p>Easy products and useful information.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Be clear</h3>
+                        <p>Simple language and clear details.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Be approachable</h3>
+                        <p>We welcome customer questions.</p>
+                    </div>
+                </div>
+                <h2 class="sub">Who we work with</h2>
+                <div class="card-grid three">
+                    <div class="card">
+                        <h3>Retail customers</h3>
+                        <p>Customers looking for everyday packaging.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Small &amp; medium businesses</h3>
+                        <p>Small and growing business owners.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Suppliers &amp; partners</h3>
+                        <p>Our trusted suppliers and business partners.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section white" id="contact" aria-labelledby="enquiry-title">
+            <div class="container contact-grid">
+                <div class="enquiry">
+                    <h2 id="enquiry-title">Send an enquiry</h2>
+                    <p class="note">Fields marked “required” must be completed.</p>
+                    <form id="enquiry-form" action="#" method="post" novalidate>
+                        <fieldset>
+                            <legend>Enquiry type</legend>
+                            <div class="segmented">
+                                <input type="radio" id="type-product" name="enquiry-type" value="product" checked>
+                                <label for="type-product">Product enquiry</label>
+                                <input type="radio" id="type-partnership" name="enquiry-type" value="partnership">
+                                <label for="type-partnership">Partnership</label>
+                            </div>
+                        </fieldset>
+                        <div class="grid-2">
+                            <div class="field">
+                                <label for="full-name">Full name <span class="req"></span></label>
+                                <input type="text" id="full-name" name="name" autocomplete="name" required
+                                    placeholder="Enter your full name" aria-describedby="full-name-error">
+                                <span class="error" id="full-name-error" role="alert"></span>
+                            </div>
+                            <div class="field">
+                                <label for="email">Email <span class="req"></span></label>
+                                <input type="email" id="email" name="email" autocomplete="email" required
+                                    placeholder="Enter your email" aria-describedby="email-error">
+                                <span class="error" id="email-error" role="alert"></span>
+                            </div>
+                        </div>
+                        <div class="grid-2">
+                            <div class="field">
+                                <label for="company">Company / organization</label>
+                                <input type="text" id="company" name="company" autocomplete="organization"
+                                    placeholder="Enter company name">
+                            </div>
+                            <div class="field">
+                                <label for="phone">Phone number</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel"
+                                    placeholder="Include country code">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="message">Message <span class="req"></span></label>
+                            <textarea id="message" name="message" required
+                                placeholder="Tell us what you need to pack, dimensions, quantity and intended use."
+                                aria-describedby="message-error"></textarea>
+                            <span class="error" id="message-error" role="alert"></span>
+                        </div>
+                        <p class="note">Classroom template: do not enter real personal information or payment details.
+                        </p>
+                        <button class="btn" type="submit">Send enquiry</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                        <p class="note">Design example only. No live submission is connected.</p>
+                    </form>
+                </div>
+
+                <aside aria-label="Contact information">
+                    <section class="info-card">
+                        <h2>Based in Phnom Penh</h2>
+                        <address>Mekong Pack Solutions<br>Phnom Penh, Cambodia</address>
+                        <ul>
+                            <li>Email: <a href="mailto:hello@example.com">hello@example.com</a></li>
+                            <li>Phone: <a href="tel:+8550969340291">+855 096 9340291</a></li>
+                            <li>Opening hours: [to be confirmed]</li>
+                        </ul>
+                    </section>
+                    <section class="info-card">
+                        <h2>Help us understand your needs</h2>
+                        <ul>
+                            <li>Packaging category</li>
+                            <li>Item dimensions and weight</li>
+                            <li>Approximate quantity</li>
+                            <li>Intended use or packing method</li>
+                        </ul>
+                    </section>
+                </aside>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container">
+                <h2>Interested in working together?</h2>
+                <p>Suppliers and partners: introduce your organization, the packaging you supply or the collaboration
+                    you propose. Select “Partnership” in your enquiry and include the information needed to start a
+                    useful conversation.</p>
+                <a class="btn btn-light" href="#contact" data-type="partnership">Propose a partnership</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div><strong>Mekong Pack Solutions</strong>
+                    <p>Practical packaging. Friendly communication.</p>
+                </div>
+                <a class="footer-cta" href="#contact">Send an enquiry</a>
+            </div>
+            <div class="footer-grid">
+                <nav aria-labelledby="footer-explore">
+                    <h2 id="footer-explore">Explore</h2>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact / Partnership</a></li>
+                    </ul>
+                </nav>
+                <section aria-labelledby="footer-contact">
+                    <h2 id="footer-contact">Contact us</h2>
+                    <address>
+                        <ul>
+                            <li>[Street address], Phnom Penh, Cambodia</li>
+                            <li><a href="tel:+8550969340291">+855 096 9340291</a></li>
+                            <li><a href="https://siavfong2@gmail.com">siavfong2@gmail.com</a></li>
+                        </ul>
+                    </address>
+                    <ul class="social-list">
+                        <li><a href="https://t.me/Chea_Siav_Fong" target="_blank" rel="noopener noreferrer"
+                                aria-label="Telegram (opens in a new tab)"><svg viewBox="0 0 24 24" width="22"
+                                    height="22" aria-hidden="true">
+                                    <path fill="currentColor" fill-rule="evenodd"
+                                        d="M21.5 4.5 2.9 11.7c-.9.4-.9 1.6 0 1.9l4.6 1.5 1.8 5.5c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.4c.6.4 1.4.1 1.6-.6l3-15.2c.2-.9-.7-1.6-1.5-1.3zM9.1 14.2l8.8-5.5-6.8 6.6-.3 3z" />
+                                </svg></a></li>
+                        <li><a href="https://www.facebook.com/share/1FCpqzx8hT/" target="_blank"
+                                rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><svg
+                                    viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                                    <path fill="currentColor"
+                                        d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.7 1.8-1.7h1.5V3.4c-.3 0-1.2-.2-2.3-.2-2.4 0-4 1.4-4 4.1v2.5H7.7V13h2.8v8z" />
+                                </svg></a></li>
+                        <li><a href="https://tiktok.com/@siav.fong" target="_blank" rel="noopener noreferrer"
+                                aria-label="TikTok (opens in a new tab)"><svg viewBox="0 0 24 24" width="22" height="22"
+                                    aria-hidden="true">
+                                    <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 3v11.2a3.7 3.7 0 1 1-3.7-3.7" />
+                                        <path d="M14 3c.4 2.6 2 4.2 4.8 4.4" />
+                                    </g>
+                                </svg></a></li>
+                    </ul>
+                </section>
+                <section aria-labelledby="footer-about">
+                    <h2 id="footer-about">About this site</h2>
+                    <p>Simulated company for learning. Illustrative products, not a live catalogue.</p>
+                </section>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="year">2026</span> Mekong Pack Solutions. Classroom concept. Verify all details before
+                    publishing.</p>
+                <a href="#main">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
 </body>
+
 </html>
