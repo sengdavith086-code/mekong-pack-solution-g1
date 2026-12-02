@@ -83,7 +83,7 @@ ul {
 }
 
 .label {
-    color: var(--green);
+    color: #b94400;
     font-size: 0.8125rem;
     font-weight: 700;
     margin-bottom: 0.75rem;
@@ -316,7 +316,7 @@ ul {
 }
 
 .product-card span {
-    color: var(--green);
+    color: #b94400;
     font-size: 0.75rem;
     margin-top: 0.4rem;
 }
