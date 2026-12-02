@@ -849,16 +849,12 @@ textarea {
 }
 
 .catalogue-head h2 {
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    font-family: "Inter", system-ui, "Segoe UI", Arial, sans-serif;
+    font-size: clamp(2rem, 5vw, 2rem);
     font-weight: 600;
     line-height: 1.1;
 }
 
-.catalogue-head h2 em {
-    color: var(--primary);
-    font-style: italic;
-}
 
 .head-desc {
     max-width: 17rem;
